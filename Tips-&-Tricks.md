@@ -1,4 +1,4 @@
-Vim like "Go To Definition"  key binding (works only with Vintage package)
+### Vim like "Go To Definition"  key binding (works only with Vintage package)
 
 ```json
     {
