@@ -14,7 +14,9 @@ Traceback (most recent call last):
 WindowsError: [Error 2] The System can't find the specified file
 ```
 **Why?**
+
 System could not found 'python'. 
 
 **Possible Solution**
+
 Check yours path to python interpreter in settings.
