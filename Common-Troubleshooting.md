@@ -1,4 +1,4 @@
-### WindowsError: [Error 2] The System can't find the specified file
+### Path to python interpreter not specified or broken
 
 ```
 Daemon process failed with next parameters: [u'python', '-B', 'jedi_daemon.py', '-p', '', '-f', u'required'] {'stdout': -1, 'startupinfo': <subprocess.STARTUPINFO instance at 0x00000000036A8E48>, 'stdin': -1, 'stderr': -1, 'bufsize': -1, 'cwd': 'C:\\Users\\jonas\\AppData\\Roaming\\Sublime Text 2\\Packages\\Jedi - Python autocompletion', 'universal_newlines': True}
